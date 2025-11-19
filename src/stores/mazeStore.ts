@@ -61,7 +61,7 @@ const useMazeStore = create<MazeState>((set, get) => ({
   moves: 0,
   gameWon: false,
   showSolution: false,
-  selectedAlgorithm: 'astar',
+  selectedAlgorithm: 'dfs',
   solutionPath: [],
   isAnimating: false,
   selectedCharacter: characters[0],

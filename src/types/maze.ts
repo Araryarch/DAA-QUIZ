@@ -11,5 +11,5 @@ export interface Position {
   y: number
 }
 
-export type Algorithm = 'dfs' | 'bfs' | 'dijkstra' | 'astar'
+export type Algorithm = 'dfs'
 export type Direction = 'up' | 'down' | 'left' | 'right'

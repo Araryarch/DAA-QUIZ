@@ -1,5 +1,5 @@
 import { Cell, Position } from '@/types/maze'
-import { generateClassicMaze, solveBFS } from './algorithms'
+import { generateClassicMaze, solveDFS } from './algorithms'
 import { getGridSize } from './maze-utils'
 import { GAME_CONFIG } from './gameConstants'
 
@@ -30,7 +30,7 @@ export const generateSolvableMaze = (level: number): GeneratedMazeResult => {
       newMaze[gridSize - 2][gridSize - 2] = 'empty'
     }
 
-    const { path } = solveBFS(playerPos, objectivePos, newMaze, gridSize)
+    const { path } = solveDFS(playerPos, objectivePos, newMaze, gridSize)
     isSolvable = path.length > 0
 
     if (attempts > GAME_CONFIG.MAZE_GENERATION_MAX_ATTEMPTS) {
