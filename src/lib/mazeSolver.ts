@@ -1,6 +1,5 @@
 import { Algorithm, Position, Cell } from '@/types/maze'
-import { solveAStar, solveBFS, solveDFS, solveDijkstra } from './algorithms'
-import { heuristic } from './maze-utils'
+import { solveDFS } from './algorithms'
 
 export interface SolveResult {
   path: Position[]
@@ -14,16 +13,5 @@ export const solveMaze = (
   maze: Cell[][],
   gridSize: number,
 ): SolveResult => {
-  switch (algorithm) {
-    case 'dfs':
-      return solveDFS(playerPos, objectivePos, maze, gridSize)
-    case 'bfs':
-      return solveBFS(playerPos, objectivePos, maze, gridSize)
-    case 'dijkstra':
-      return solveDijkstra(playerPos, objectivePos, maze, gridSize)
-    case 'astar':
-      return solveAStar(playerPos, objectivePos, maze, gridSize, heuristic)
-    default:
-      return { path: [], visited: [] }
-  }
+  return solveDFS(playerPos, objectivePos, maze, gridSize)  
 }

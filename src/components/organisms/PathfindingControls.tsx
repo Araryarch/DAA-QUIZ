@@ -32,9 +32,6 @@ export const PathfindingControls = ({
       disabled={showSolution || isAnimating}
       aria-label="Select pathfinding algorithm"
     >
-      <option value="astar">A* Algorithm</option>
-      <option value="bfs">Breadth-First Search</option>
-      <option value="dijkstra">Dijkstra&apos;s Algorithm</option>
       <option value="dfs">Depth-First Search</option>
     </select>
 

@@ -5,10 +5,6 @@ export const getGridSize = (level: number) => {
   return raw % 2 === 1 ? raw : raw - 1
 }
 
-export const heuristic = (a: Position, b: Position): number => {
-  return Math.abs(a.x - b.x) + Math.abs(a.y - b.y)
-}
-
 export const getNeighbors = (
   pos: Position,
   mazeGrid: Cell[][],
